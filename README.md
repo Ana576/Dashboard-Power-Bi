@@ -17,6 +17,7 @@ O Dashboard Comercial no Power BI oferece uma visão abrangente e intuitiva das 
 **Análise de Estoques:** Monitorar os níveis de estoque e identifique produtos com baixo giro ou excesso de inventário.
 
 
+
 ## Documentação técnica
 
 ### Tecnologia
@@ -32,6 +33,8 @@ Este repositório apresenta uma demonstração visual do dashboard. A base de da
 
 **Contato Whatsapp:**
  (71)99332-8282
+
+ 
 
  ![Imagem do WhatsApp de 2024-03-07 à(s) 22 43 45_05038a16](https://github.com/Ana576/Ana-Vit-ria/assets/82422887/148f8b36-3607-4a92-81f0-15573aab99ac)
 
